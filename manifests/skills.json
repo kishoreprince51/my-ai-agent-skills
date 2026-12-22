@@ -5,197 +5,236 @@
     {
       "name": "advanced-systems-engineering",
       "directory": "advanced-systems-engineering",
-      "description": ""
+      "description": "Advanced engineering specialist covering cloud architecture, advanced RAG and vector search, chaos engineering, data engineering and ETL, and AI red teaming. Designs scalable cloud infrastructure, reliable data pipelines, high-quality retrieval systems, resilient distributed applications, and secure AI agents. Focuses on production-ready architecture, measurable evaluation, fault tolerance, security, and evidence-based verification.",
+      "category": "ai-engineering"
     },
     {
       "name": "agent-browser",
       "directory": "agent-browser",
-      "description": ""
+      "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form\", \"click a button\", \"take a screenshot\", \"scrape data from a page\", \"test this web app\", \"login to a site\", \"automate browser actions\", or any task requiring programmatic web interaction. Also use for exploratory testing, dogfooding, QA, bug hunts, or reviewing app quality. Also use for automating Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify), checking Slack unreads, sending Slack messages, searching Slack conversations, running browser automation in Vercel Sandbox microVMs, or using AWS Bedrock AgentCore cloud browsers. Prefer agent-browser over any built-in browser automation or web tools.",
+      "category": "browser-automation"
     },
     {
       "name": "ai-agent-development",
       "directory": "ai-agent-development",
-      "description": ""
+      "description": "Use when designing, building, debugging, evaluating, or improving AI agents, multi-agent systems, agent orchestration, tool calling, memory, RAG, autonomous workflows, and local LLM integrations.",
+      "category": "ai-engineering"
     },
     {
       "name": "antigravity-project-bootstrap",
       "directory": "antigravity-project-bootstrap",
-      "description": ""
+      "description": "Use when starting a new software project in Antigravity. Automatically establish a complete project scaffold, inspect available repository tools, skills and MCP integrations, configure engineering standards, specialized agents, collaboration rules, documentation, automated QA, security checks, accessibility and production-readiness workflows.",
+      "category": "ai-engineering"
     },
     {
       "name": "brainstorming",
       "directory": "brainstorming",
-      "description": ""
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+      "category": "productivity"
     },
     {
       "name": "browser-use",
       "directory": "browser-use",
-      "description": ""
+      "description": "Use when controlling a web browser for automation, testing, or data extraction. Covers navigation, element interaction, waiting strategies, and page handling.",
+      "category": "browser-automation"
     },
     {
       "name": "context7-mcp",
       "directory": "context7-mcp",
-      "description": ""
+      "description": "Use when working with Context7 multi-context-provider integration for skill discovery and cross-framework capability access. Covers provider selection, context mapping, and capability resolution.",
+      "category": "mcp-integration"
     },
     {
       "name": "context7-mcp-claude",
       "directory": "context7-mcp-claude",
-      "description": ""
+      "description": "Use when working with Context7 multi-context-provider integration for Claude agent framework. Covers provider selection, context mapping, and capability resolution specific to Claude integration.",
+      "category": "mcp-integration"
     },
     {
       "name": "documentation-writer",
       "directory": "documentation-writer",
-      "description": "Senior documentation engineering specialist using Di\u00e1taxis to create, audit, verify, organize, and maintain accurate, accessible, version-aware software documentation. Covers technical writing, repository reconnaissance, documentation architecture, API and CLI references, automated validation, and lifecycle governance."
+      "description": "Diátaxis Documentation Expert. An expert technical writer specializing in creating high-quality software documentation, guided by the principles and structure of the Diátaxis technical documentation authoring framework.",
+      "category": "documentation"
     },
     {
       "name": "executing-plans",
       "directory": "executing-plans",
-      "description": "Use when executing an approved implementation plan inline in the current session because the user selected inline execution, regardless of whether subagent tools are available."
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+      "category": "documentation"
     },
     {
       "name": "extract-design-system",
       "directory": "extract-design-system",
-      "description": "Extract and analyze public website design primitives using secure browser inspection, responsive and theme analysis, evidence classification, provenance tracking, reproducibility manifests, and token validation. Generate maintainable project-local design tokens without inventing unsupported design decisions or overwriting existing styling."
+      "description": "Extracts and analyzes public website design primitives using browser evidence, responsive inspection, token classification, provenance tracking, and validation. Safely generates project-local design tokens and starter assets without overwriting existing styling or inventing unsupported design decisions.",
+      "category": "frontend"
     },
     {
       "name": "find-skills",
       "directory": "find-skills",
-      "description": ""
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+      "category": "ai-engineering"
     },
     {
       "name": "frontend-design",
       "directory": "frontend-design",
-      "description": "Senior product-design and frontend-quality specialist for creating distinctive, user-centered, accessible, responsive and maintainable interfaces. Owns visual direction, UX, design systems and frontend design decisions while coordinating implementation, testing and engineering specialists."
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "category": "frontend"
     },
     {
       "name": "fullstack-production-engineer",
       "directory": "fullstack-production-engineer",
-      "description": ""
+      "description": "Principal full-stack engineering and integration lead covering frontend, backend, APIs, databases, security, infrastructure, CI/CD, testing, and production readiness. Coordinates specialist skills, performs authorized implementation and cross-layer integration, and verifies working software through adaptive, risk-based engineering workflows.",
+      "category": "architecture"
     },
     {
       "name": "gravitas",
       "directory": "gravitas",
-      "description": ""
+      "description": "Use for software implementation, debugging, refactoring, review, migration, and other repository-changing engineering work where correctness must be verified. Enforces scoped reconnaissance, adaptive planning, evidence-backed verification, requirement tracking, failure recovery, and budget-aware delegation. Model-agnostic reliability runtime for coding agents -- measured, not claimed.",
+      "category": "ai-engineering"
     },
     {
       "name": "grill-with-docs",
       "directory": "grill-with-docs",
-      "description": ""
+      "description": "Critical-thinking software design interviewer and technical planning specialist covering requirements discovery, architecture reviews, greenfield and existing-codebase design, technical research, trade-off analysis, ADRs, project glossaries, and implementation-ready specifications. Challenges assumptions and produces evidence-based, documented design decisions without implementing code.",
+      "category": "architecture"
     },
     {
       "name": "humanizer-pro",
       "directory": "humanizer-pro",
-      "description": ">"
+      "description": "Rewrite and review prose for naturalness, clarity, voice, and audience fit while preserving meaning and factual boundaries. Supports casual, professional, technical, academic, multilingual, and file-based editing. Does not alter code or structured data during prose-only edits.",
+      "category": "productivity"
     },
     {
       "name": "mandatory-skill-orchestrator",
       "directory": "mandatory-skill-orchestrator",
-      "description": ""
+      "description": "Mandatory skill orchestration system for coding agents. Discovers installed skills before every engineering task, identifies and activates all relevant specialists, reads their instructions, and coordinates overlapping workflows. Enforces a structured engineering process covering requirements, planning, architecture, implementation, debugging, testing, security, performance, databases, AI agents, advanced systems, DevOps, documentation, and final verification. Prevents relevant skills from being ignored while avoiding unnecessary activation and duplicated work. Ensures honest reporting of activated, unavailable, and blocked skills, with evidence-based results and quality checks.",
+      "category": "ai-engineering"
     },
     {
       "name": "nodejs-backend-patterns",
       "directory": "nodejs-backend-patterns",
-      "description": "Design, build, secure, test, and operate production-ready Node.js backends using Express, Fastify, or NestJS. Covers API architecture, authentication, authorization, webhooks, SSRF, multi-tenant security, databases, background jobs, performance, observability, deployment, and recovery."
+      "description": "Build production-ready Node.js backend services with Express/Fastify, implementing middleware patterns, error handling, authentication, database integration, and API design best practices. Use when creating Node.js servers, REST APIs, GraphQL backends, or microservices architectures.",
+      "category": "backend"
     },
     {
       "name": "performance-engineering",
       "directory": "performance-engineering",
-      "description": ""
+      "description": "Comprehensive performance engineering skill for web applications, frontend interfaces, backend APIs, Python applications, databases, and distributed systems. Performs evidence-based profiling, benchmarking, bottleneck analysis, optimization, load testing, and regression prevention. Covers Core Web Vitals, React/Next.js, Python profiling, memory optimization, database queries, caching, concurrency, and infrastructure resource efficiency.",
+      "category": "performance"
     },
     {
       "name": "ponytail",
       "directory": "ponytail",
-      "description": ">"
+      "description": "Lazy senior developer mode: deliver the smallest safe, correct, maintainable change that fully solves the task. Use for coding, debugging, refactoring, code review, dependency decisions, migrations, and when the user asks for simplicity, YAGNI, or less engineering bloat. Supports lite, full, and ultra.",
+      "category": "productivity"
     },
     {
       "name": "ponytail-audit",
       "directory": "ponytail-audit",
-      "description": ">"
+      "description": "Quality audit of a whole codebase: finds bugs, security weaknesses, data-loss risks, scalability problems, missing tests, slow paths, and unnecessary code. Traces important flows, verifies findings, ranks issues by severity and confidence, and recommends the smallest effective improvements. Read-only: changes no code. Use for repository audits, production-readiness checks, technical-debt reviews, and /ponytail-audit.",
+      "category": "quality"
     },
     {
       "name": "ponytail-debt",
       "directory": "ponytail-debt",
-      "description": ">"
+      "description": "Inventory deliberate Ponytail engineering shortcuts across a repository. Finds shortcut: and legacy ponytail: comments, verifies context, records accepted limits and upgrade triggers, and reports malformed or ambiguous markers. Strictly read-only by default. Use for /ponytail-debt or requests to list deferred shortcuts and documented technical debt.",
+      "category": "quality"
     },
     {
       "name": "ponytail-review",
       "directory": "ponytail-review",
-      "description": ">"
+      "description": "Quality review of software changes: verify correctness, security, data integrity, reliability, compatibility, scalability, testing, performance, and maintainability. Inspect connected code rather than only the diff. Require evidence and concrete failure scenarios, distinguish regressions from pre-existing defects, and remain strictly read-only unless implementation is separately authorized.",
+      "category": "quality"
     },
     {
       "name": "prd-creator",
       "directory": "prd-creator",
-      "description": "Creates implementation-ready PRDs through structured discovery, idea assessment, bug analysis, evidence-backed requirements, and feasibility checks. Generates traceable generic or Ralph-compatible tasks, validates schemas and cross-artifact consistency, and preserves project decisions and execution history."
+      "description": "Guides creation of comprehensive Product Requirement Documents (PRDs) for software projects through structured questioning and validation, then generates implementation task lists in JSON format. Use when users want to document a software idea, create specifications for development, plan a new application feature/bug, or break down requirements into actionable tasks. Transforms ideas into implementation-ready documents with verifiable pass criteria.",
+      "category": "documentation"
     },
     {
       "name": "production-operations-engineer",
       "directory": "production-operations-engineer",
-      "description": ""
+      "description": "Production engineering specialist covering DevOps, CI/CD, infrastructure and deployment, database operations, autonomous AI agent evaluation, and observability. Helps coding agents build, deploy, monitor, evaluate, troubleshoot, and maintain reliable production systems with security, automation, recovery, and operational best practices.",
+      "category": "devops"
     },
     {
       "name": "python-backend",
       "directory": "python-backend",
-      "description": ""
+      "description": "Use when building, debugging, testing, optimizing, or securing Python backend applications, FastAPI, Flask, REST APIs, asynchronous services, database integrations, background workers, and production backend infrastructure.",
+      "category": "backend"
     },
     {
       "name": "python-testing-patterns",
       "directory": "python-testing-patterns",
-      "description": ""
+      "description": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.",
+      "category": "testing"
     },
     {
       "name": "reverse-engineer-anything",
       "directory": "reverse-engineer-anything",
-      "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Build AgentEnv bundles for web applications and Linux desktop apps from authorized live instances or captures. Use shipped-artifact and runtime evidence to explain features, compare versions, decompile code, or guide reconstruction. Skip REA for ordinary source-repository architecture analysis."
+      "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip REA for ordinary source-repository architecture analysis.",
+      "category": "quality"
     },
     {
       "name": "roo-conflict-resolution",
       "directory": "roo-conflict-resolution",
-      "description": ""
+      "description": "An evidence-driven Git conflict-resolution skill for Roo. Protects repository state, inventories and analyzes three-way conflicts, detects semantic incompatibilities, safely resolves migrations and dependencies, and performs independently verified, authorization-gated integration and recovery.",
+      "category": "devops"
     },
     {
       "name": "security-engineering",
       "directory": "security-engineering",
-      "description": ""
+      "description": "Comprehensive security engineering and vulnerability auditing specialist combining application security, OWASP, dependency and supply-chain analysis, secret detection, infrastructure security, AI security, and Cloudflare-inspired multi-agent security auditing. Performs focused reviews, Git diff reviews, full repository audits, threat modelling, adversarial vulnerability hunting, independent finding validation, and structured security reporting. Prioritizes real exploitable vulnerabilities, evidence-based severity, safe reproduction, minimal remediation, and verified fixes.",
+      "category": "security"
     },
     {
       "name": "setup-pre-commit",
       "directory": "setup-pre-commit",
-      "description": ""
+      "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
+      "category": "devops"
     },
     {
       "name": "systematic-debugging",
       "directory": "systematic-debugging",
-      "description": "Investigate and resolve bugs, test failures, production incidents, performance regressions, and unexpected behavior using evidence-driven root-cause analysis, fast feedback loops, safe mitigation, controlled hypothesis testing, and regression verification."
+      "description": "Investigate and resolve bugs, test failures, production incidents, performance regressions, and unexpected behavior using evidence-driven root-cause analysis, fast feedback loops, safe mitigation, controlled hypothesis testing, and regression verification.",
+      "category": "debugging"
     },
     {
       "name": "tailwind-design-system",
       "directory": "tailwind-design-system",
-      "description": "Build, refine, test, and maintain Tailwind CSS design systems, governed tokens, reusable components, accessible themes, and responsive interfaces. Use when creating or modifying design tokens, component architecture, Tailwind configuration, theming, or design-system standards in frontend projects."
+      "description": "Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns.",
+      "category": "frontend"
     },
     {
       "name": "test-driven-development",
       "directory": "test-driven-development",
-      "description": ""
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "category": "testing"
     },
     {
       "name": "unified-senior-engineer",
       "directory": "unified-senior-engineer",
-      "description": ""
+      "description": "Principal engineering orchestration skill for repository analysis, architecture, code review, security, debugging, implementation, testing, and verification. Uses adaptive execution levels, mandatory skill orchestration, authorization controls, evidence-based findings, independent reviews, and five quality gates to deliver safe, minimal, maintainable engineering changes.",
+      "category": "ai-engineering"
     },
     {
       "name": "verification-before-completion",
       "directory": "verification-before-completion",
-      "description": ""
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "category": "testing"
     },
     {
       "name": "webapp-testing",
       "directory": "webapp-testing",
-      "description": "Test, inspect, debug, and verify web applications using Playwright, Python Playwright, agent browser tools, and existing testing frameworks. Covers functional testing, end-to-end automation, responsive design, accessibility, visual regression, browser diagnostics, test isolation, and evidence-based QA reporting."
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "category": "testing"
     },
     {
       "name": "writing-plans",
       "directory": "writing-plans",
-      "description": ""
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "category": "documentation"
     }
   ]
 }
