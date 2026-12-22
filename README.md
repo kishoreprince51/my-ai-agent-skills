@@ -2,7 +2,7 @@
 
 ![AI Agent Skills Library](assets/banners/hero.svg)
 
-**A curated collection of 39 production-oriented AI agent skills.**
+**A curated collection of 44 production-oriented AI agent skills.**
 
 This repository gathers specialized skills for software engineering, architecture, security, testing, debugging, documentation, DevOps, and AI agent development into one consistent, discoverable library.
 
@@ -31,7 +31,7 @@ Each skill is self-contained in its own directory and follows a documented struc
 
 ## Overview
 
-AI agents perform best when they have clear, focused instructions for specific tasks. This library provides 39 such instructions as reusable skills, each with a defined scope, trigger conditions, and expected behavior.
+AI agents perform best when they have clear, focused instructions for specific tasks. This library provides 44 such instructions as reusable skills, each with a defined scope, trigger conditions, and expected behavior.
 
 The skills originate from multiple agent frameworks and have been consolidated into one repository with a consistent layout, validated metadata, and documented installation paths.
 
@@ -53,8 +53,8 @@ The goal is simple: give an agent the right skill for the right task, with no gu
 
 | Metric | Value |
 |---|---|
-| Total skills | 39 |
-| Categories | 16 |
+| Total skills | 44 |
+| Categories | 14 |
 | Skill format | `skills/<name>/SKILL.md` |
 | License | MIT |
 | Validation | `scripts/validate-skills.py` |
@@ -70,16 +70,15 @@ The goal is simple: give an agent the right skill for the right task, with no gu
 | Backend | 2 | Node.js and Python backend patterns | `nodejs-backend-patterns`, `python-backend` |
 | Browser Automation | 2 | Browser control and web automation | `agent-browser`, `browser-use` |
 | Debugging | 1 | Systematic debugging methodology | `systematic-debugging` |
-| DevOps | 3 | Production operations, Git conflicts, pre-commit hooks | `production-operations-engineer`, `roo-conflict-resolution`, `setup-pre-commit` |
-| Documentation | 4 | Documentation, plans, and requirements | `documentation-writer`, `writing-plans`, `executing-plans`, `prd-creator` |
+| DevOps | 5 | Production operations, Git conflicts, pre-commit hooks, Onyx stacks, task-to-PR | `production-operations-engineer`, `onyx-dev-stack`, `ponytail-task-to-pr` |
+| Documentation | 5 | Documentation, plans, requirements, repo polish | `documentation-writer`, `writing-plans`, `executing-plans`, `prd-creator`, `github-repo-polish` |
 | Frontend | 3 | UI design and design systems | `frontend-design`, `extract-design-system`, `tailwind-design-system` |
 | MCP Integration | 2 | Context7 multi-context provider integration | `context7-mcp`, `context7-mcp-claude` |
 | Performance | 1 | Performance engineering and optimization | `performance-engineering` |
-| Productivity | 4 | Brainstorming, prose editing, and lazy senior dev mode | `brainstorming`, `humanizer-pro`, `ponytail` |
-| Quality | 3 | Codebase audits and quality reviews | `ponytail-audit`, `ponytail-review`, `reverse-engineer-anything` |
+| Productivity | 5 | Brainstorming, prose editing, lazy senior dev mode, help, gain | `brainstorming`, `humanizer-pro`, `ponytail`, `ponytail-help`, `ponytail-gain` |
+| Quality | 4 | Codebase audits, quality reviews, reverse engineering | `ponytail-audit`, `ponytail-review`, `ponytail-debt`, `reverse-engineer-anything` |
 | Security | 1 | Security engineering and auditing | `security-engineering` |
 | Testing | 4 | TDD, Python testing, web testing, verification | `test-driven-development`, `python-testing-patterns`, `webapp-testing`, `verification-before-completion` |
-| Advanced Systems | 1 | Cloud, RAG, chaos engineering, data engineering | `advanced-systems-engineering` |
 
 Category counts are based on the primary category assigned to each skill in `manifests/skills.json`.
 
@@ -87,7 +86,7 @@ Category counts are based on the primary category assigned to each skill in `man
 
 ## Skill Catalog
 
-All 39 skills, listed alphabetically. Each name links to its `SKILL.md`.
+All 44 skills, listed alphabetically. Each name links to its `SKILL.md`.
 
 | Skill | Category | Description |
 |---|---|---|
@@ -105,16 +104,21 @@ All 39 skills, listed alphabetically. Each name links to its `SKILL.md`.
 | [find-skills](skills/find-skills/SKILL.md) | AI Engineering | Skill discovery and installation |
 | [frontend-design](skills/frontend-design/SKILL.md) | Frontend | Distinctive UI design guidance |
 | [fullstack-production-engineer](skills/fullstack-production-engineer/SKILL.md) | Architecture | Full-stack engineering and integration |
+| [github-repo-polish](skills/github-repo-polish/SKILL.md) | Documentation | Repository presentation audit and polish |
 | [gravitas](skills/gravitas/SKILL.md) | AI Engineering | Engineering reliability runtime |
 | [grill-with-docs](skills/grill-with-docs/SKILL.md) | Architecture | Software design interviewing and planning |
 | [humanizer-pro](skills/humanizer-pro/SKILL.md) | Productivity | Prose naturalness and voice |
 | [mandatory-skill-orchestrator](skills/mandatory-skill-orchestrator/SKILL.md) | AI Engineering | Skill orchestration system |
 | [nodejs-backend-patterns](skills/nodejs-backend-patterns/SKILL.md) | Backend | Node.js backend patterns |
+| [onyx-dev-stack](skills/onyx-dev-stack/SKILL.md) | DevOps | Onyx development stack lifecycle |
 | [performance-engineering](skills/performance-engineering/SKILL.md) | Performance | Performance optimization |
 | [ponytail](skills/ponytail/SKILL.md) | Productivity | Lazy senior dev mode |
+| [ponytail-gain](skills/ponytail-gain/SKILL.md) | Productivity | Ponytail benchmark scoreboard |
+| [ponytail-help](skills/ponytail-help/SKILL.md) | Productivity | Ponytail quick reference |
 | [ponytail-audit](skills/ponytail-audit/SKILL.md) | Quality | Codebase quality audit |
 | [ponytail-debt](skills/ponytail-debt/SKILL.md) | Quality | Debt ledger reporting |
 | [ponytail-review](skills/ponytail-review/SKILL.md) | Quality | Quality review of changes |
+| [ponytail-task-to-pr](skills/ponytail-task-to-pr/SKILL.md) | DevOps | Task to pull request workflow |
 | [prd-creator](skills/prd-creator/SKILL.md) | Documentation | Product requirement documents |
 | [production-operations-engineer](skills/production-operations-engineer/SKILL.md) | DevOps | DevOps and production operations |
 | [python-backend](skills/python-backend/SKILL.md) | Backend | Python backend development |

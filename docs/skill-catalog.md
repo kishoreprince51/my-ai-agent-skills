@@ -4,73 +4,74 @@ This is the full catalog of skills in this repository. A machine-readable versio
 
 ## Skills by Category
 
-### AI Engineering
-- `advanced-systems-engineering` — Cloud architecture, RAG, chaos engineering, data engineering, AI red teaming
-- `ai-agent-development` — Design, build, debug, evaluate AI agents and multi-agent systems
-- `antigravity-project-bootstrap` — Complete project scaffold for Antigravity
-- `find-skills` — Skill discovery and installation
-- `gravitas` — Engineering reliability runtime
-- `mandatory-skill-orchestrator` — Skill orchestration system
-- `unified-senior-engineer` — Principal engineering orchestration
+### ai-engineering
+- `advanced-systems-engineering` — Advanced engineering specialist covering cloud architecture, advanced RAG and vector search, chaos e...
+- `ai-agent-development` — Use when designing, building, debugging, evaluating, or improving AI agents, multi-agent systems, ag...
+- `antigravity-project-bootstrap` — Use when starting a new software project in Antigravity.
+- `find-skills` — Helps users discover and install agent skills when they ask questions like "how do I do X", "find a ...
+- `gravitas` — Use for software implementation, debugging, refactoring, review, migration, and other repository-cha...
+- `mandatory-skill-orchestrator` — Mandatory skill orchestration system for coding agents.
+- `unified-senior-engineer` — Principal engineering orchestration skill for repository analysis, architecture, code review, securi...
 
-### Architecture
-- `fullstack-production-engineer` — Full-stack engineering and integration
-- `grill-with-docs` — Software design interviewing and planning
+### architecture
+- `fullstack-production-engineer` — Principal full-stack engineering and integration lead covering frontend, backend, APIs, databases, s...
+- `grill-with-docs` — Critical-thinking software design interviewer and technical planning specialist covering requirement...
 
-### Backend
-- `nodejs-backend-patterns` — Node.js backend patterns
-- `python-backend` — Python backend development
+### backend
+- `nodejs-backend-patterns` — Build production-ready Node.
+- `python-backend` — Use when building, debugging, testing, optimizing, or securing Python backend applications, FastAPI,...
 
-### Browser Automation
-- `agent-browser` — Browser automation CLI for AI agents
-- `browser-use` — Browser automation with Playwright
+### browser-automation
+- `agent-browser` — Browser automation CLI for AI agents.
+- `browser-use` — Use when controlling a web browser for automation, testing, or data extraction.
 
-### Debugging
-- `systematic-debugging` — Debugging methodology
+### debugging
+- `systematic-debugging` — Investigate and resolve bugs, test failures, production incidents, performance regressions, and unex...
 
-### DevOps
-- `production-operations-engineer` — DevOps and production operations
-- `roo-conflict-resolution` — Git conflict resolution
-- `setup-pre-commit` — Pre-commit hooks setup
+### devops
+- `production-operations-engineer` — Production engineering specialist covering DevOps, CI/CD, infrastructure and deployment, database op...
+- `roo-conflict-resolution` — An evidence-driven Git conflict-resolution skill for Roo.
+- `setup-pre-commit` — Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current r...
+- `onyx-dev-stack` — Safely inspect, start, recover, validate, and stop Onyx development stacks using the repository-comp...
+- `ponytail-task-to-pr` — Takes an explicitly authorized engineering task or existing PR through implementation, verification,...
 
-### Documentation
-- `documentation-writer` — Documentation engineering with Diataxis
-- `executing-plans` — Implementation plan execution
-- `prd-creator` — Product requirement documents
-- `writing-plans` — Implementation planning
+### documentation
+- `documentation-writer` — DiÃ¡taxis Documentation Expert.
+- `executing-plans` — Use when executing an implementation plan in the current session as the implementer yourself â€” you...
+- `prd-creator` — Guides creation of comprehensive Product Requirement Documents (PRDs) for software projects through ...
+- `writing-plans` — Use when you have a spec or requirements for a multi-step task, before touching code.
+- `github-repo-polish` — Audit, plan, or safely improve a GitHub repository's public presentation, documentation, visual asse...
 
-### Frontend
-- `extract-design-system` — Design system extraction from websites
-- `frontend-design` — Distinctive UI design guidance
-- `tailwind-design-system` — Tailwind CSS design systems
+### frontend
+- `extract-design-system` — Extracts and analyzes public website design primitives using browser evidence, responsive inspection...
+- `frontend-design` — Guidance for distinctive, intentional visual design when building new UI or reshaping an existing on...
+- `tailwind-design-system` — Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsi...
 
-### MCP Integration
-- `context7-mcp` — Context7 MCP server integration
-- `context7-mcp-claude` — Context7 MCP server (Claude variant)
+### mcp-integration
+- `context7-mcp` — Use when working with Context7 multi-context-provider integration for skill discovery and cross-fram...
+- `context7-mcp-claude` — Use when working with Context7 multi-context-provider integration for Claude agent framework.
 
-### Performance
-- `performance-engineering` — Performance optimization
+### performance
+- `performance-engineering` — Comprehensive performance engineering skill for web applications, frontend interfaces, backend APIs,...
 
-### Productivity
-- `brainstorming` — Creative work ideation and design
-- `humanizer-pro` — Prose naturalness and voice
-- `ponytail` — Lazy senior dev mode
+### productivity
+- `brainstorming` — You MUST use this before any creative work - creating features, building components, adding function...
+- `humanizer-pro` — Rewrite and review prose for naturalness, clarity, voice, and audience fit while preserving meaning ...
+- `ponytail` — Lazy senior developer mode: deliver the smallest safe, correct, maintainable change that fully solve...
+- `ponytail-gain` — Display Ponytail's published engineering-impact benchmark as a concise, evidence-based scoreboard.
+- `ponytail-help` — Read-only quick reference for Ponytail levels, skills, commands, configuration, version awareness, a...
 
-### Quality
-- `ponytail-audit` — Codebase quality audit
-- `ponytail-debt` — Debt ledger reporting
-- `ponytail-review` — Quality review of changes
-- `reverse-engineer-anything` — Reverse engineering toolkit
+### quality
+- `ponytail-audit` — Quality audit of a whole codebase: finds bugs, security weaknesses, data-loss risks, scalability pro...
+- `ponytail-debt` — Inventory deliberate Ponytail engineering shortcuts across a repository.
+- `ponytail-review` — Quality review of software changes: verify correctness, security, data integrity, reliability, compa...
+- `reverse-engineer-anything` — Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with ...
 
-### Security
-- `security-engineering` — Security engineering and auditing
+### security
+- `security-engineering` — Comprehensive security engineering and vulnerability auditing specialist combining application secur...
 
-### Testing
-- `python-testing-patterns` — Python testing strategies
-- `test-driven-development` — TDD methodology
-- `verification-before-completion` — Verification before completion claims
-- `webapp-testing` — Web application testing
-
-## Alphabetical Index
-
-See the [README skill catalog](../README.md#skill-catalog) for the full alphabetical table.
+### testing
+- `python-testing-patterns` — Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven developme...
+- `test-driven-development` — Use when implementing any feature or bugfix, before writing implementation code.
+- `verification-before-completion` — Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - req...
+- `webapp-testing` — Toolkit for interacting with and testing local web applications using Playwright.

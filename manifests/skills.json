@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total": 39,
+  "total": 44,
   "skills": [
     {
       "name": "advanced-systems-engineering",
@@ -53,13 +53,13 @@
     {
       "name": "documentation-writer",
       "directory": "documentation-writer",
-      "description": "Diátaxis Documentation Expert. An expert technical writer specializing in creating high-quality software documentation, guided by the principles and structure of the Diátaxis technical documentation authoring framework.",
+      "description": "DiÃ¡taxis Documentation Expert. An expert technical writer specializing in creating high-quality software documentation, guided by the principles and structure of the DiÃ¡taxis technical documentation authoring framework.",
       "category": "documentation"
     },
     {
       "name": "executing-plans",
       "directory": "executing-plans",
-      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself â€” your human partner chose inline execution, or no subagent tool is available",
       "category": "documentation"
     },
     {
@@ -234,6 +234,36 @@
       "name": "writing-plans",
       "directory": "writing-plans",
       "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "category": "documentation"
+    },
+    {
+      "name": "onyx-dev-stack",
+      "directory": "onyx-dev-stack",
+      "description": "Safely inspect, start, recover, validate, and stop Onyx development stacks using the repository-compatible ODS CLI, with ownership, migration, resource, and data-protection preflights. Prefer frontend previews for frontend-only work and isolated infrastructure for independent datasets. Not for Kubernetes.",
+      "category": "devops"
+    },
+    {
+      "name": "ponytail-gain",
+      "directory": "ponytail-gain",
+      "description": "Display Ponytail's published engineering-impact benchmark as a concise, evidence-based scoreboard. Reports efficiency, absolute cost, hidden-check results, risky-logic test presence, injected-bug detection, and benchmark limitations. Use when the user invokes /ponytail-gain or asks for Ponytail's measured benchmark impact. Strictly read-only; never run benchmarks or modify state.",
+      "category": "productivity"
+    },
+    {
+      "name": "ponytail-help",
+      "directory": "ponytail-help",
+      "description": "Read-only quick reference for Ponytail levels, skills, commands, configuration, version awareness, and host-specific behavior. Use when the user invokes /ponytail-help or asks how to use, invoke, or understand a Ponytail installation, its commands, or its documented host differences.",
+      "category": "productivity"
+    },
+    {
+      "name": "ponytail-task-to-pr",
+      "directory": "ponytail-task-to-pr",
+      "description": "Takes an explicitly authorized engineering task or existing PR through implementation, verification, GitHub publication, and independent review. Uses isolated worktrees, scope-controlled fixes, complete review pagination, current-SHA verification, CI gates, and interruption-safe recovery. Requires approval for repository and GitHub write actions. Never merges, deploys, or releases.",
+      "category": "devops"
+    },
+    {
+      "name": "github-repo-polish",
+      "directory": "github-repo-polish",
+      "description": "Audit, plan, or safely improve a GitHub repository's public presentation, documentation, visual assets, discoverability, community health, accessibility, and maintenance signals using evidence-based scoring and explicit approval boundaries.",
       "category": "documentation"
     }
   ]
