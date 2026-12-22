@@ -1,0 +1,201 @@
+{
+  "version": "1.0",
+  "total": 39,
+  "skills": [
+    {
+      "name": "advanced-systems-engineering",
+      "directory": "advanced-systems-engineering",
+      "description": ""
+    },
+    {
+      "name": "agent-browser",
+      "directory": "agent-browser",
+      "description": ""
+    },
+    {
+      "name": "ai-agent-development",
+      "directory": "ai-agent-development",
+      "description": ""
+    },
+    {
+      "name": "antigravity-project-bootstrap",
+      "directory": "antigravity-project-bootstrap",
+      "description": ""
+    },
+    {
+      "name": "brainstorming",
+      "directory": "brainstorming",
+      "description": ""
+    },
+    {
+      "name": "browser-use",
+      "directory": "browser-use",
+      "description": ""
+    },
+    {
+      "name": "context7-mcp",
+      "directory": "context7-mcp",
+      "description": ""
+    },
+    {
+      "name": "context7-mcp-claude",
+      "directory": "context7-mcp-claude",
+      "description": ""
+    },
+    {
+      "name": "documentation-writer",
+      "directory": "documentation-writer",
+      "description": "Senior documentation engineering specialist using Di\u00e1taxis to create, audit, verify, organize, and maintain accurate, accessible, version-aware software documentation. Covers technical writing, repository reconnaissance, documentation architecture, API and CLI references, automated validation, and lifecycle governance."
+    },
+    {
+      "name": "executing-plans",
+      "directory": "executing-plans",
+      "description": "Use when executing an approved implementation plan inline in the current session because the user selected inline execution, regardless of whether subagent tools are available."
+    },
+    {
+      "name": "extract-design-system",
+      "directory": "extract-design-system",
+      "description": "Extract and analyze public website design primitives using secure browser inspection, responsive and theme analysis, evidence classification, provenance tracking, reproducibility manifests, and token validation. Generate maintainable project-local design tokens without inventing unsupported design decisions or overwriting existing styling."
+    },
+    {
+      "name": "find-skills",
+      "directory": "find-skills",
+      "description": ""
+    },
+    {
+      "name": "frontend-design",
+      "directory": "frontend-design",
+      "description": "Senior product-design and frontend-quality specialist for creating distinctive, user-centered, accessible, responsive and maintainable interfaces. Owns visual direction, UX, design systems and frontend design decisions while coordinating implementation, testing and engineering specialists."
+    },
+    {
+      "name": "fullstack-production-engineer",
+      "directory": "fullstack-production-engineer",
+      "description": ""
+    },
+    {
+      "name": "gravitas",
+      "directory": "gravitas",
+      "description": ""
+    },
+    {
+      "name": "grill-with-docs",
+      "directory": "grill-with-docs",
+      "description": ""
+    },
+    {
+      "name": "humanizer-pro",
+      "directory": "humanizer-pro",
+      "description": ">"
+    },
+    {
+      "name": "mandatory-skill-orchestrator",
+      "directory": "mandatory-skill-orchestrator",
+      "description": ""
+    },
+    {
+      "name": "nodejs-backend-patterns",
+      "directory": "nodejs-backend-patterns",
+      "description": "Design, build, secure, test, and operate production-ready Node.js backends using Express, Fastify, or NestJS. Covers API architecture, authentication, authorization, webhooks, SSRF, multi-tenant security, databases, background jobs, performance, observability, deployment, and recovery."
+    },
+    {
+      "name": "performance-engineering",
+      "directory": "performance-engineering",
+      "description": ""
+    },
+    {
+      "name": "ponytail",
+      "directory": "ponytail",
+      "description": ">"
+    },
+    {
+      "name": "ponytail-audit",
+      "directory": "ponytail-audit",
+      "description": ">"
+    },
+    {
+      "name": "ponytail-debt",
+      "directory": "ponytail-debt",
+      "description": ">"
+    },
+    {
+      "name": "ponytail-review",
+      "directory": "ponytail-review",
+      "description": ">"
+    },
+    {
+      "name": "prd-creator",
+      "directory": "prd-creator",
+      "description": "Creates implementation-ready PRDs through structured discovery, idea assessment, bug analysis, evidence-backed requirements, and feasibility checks. Generates traceable generic or Ralph-compatible tasks, validates schemas and cross-artifact consistency, and preserves project decisions and execution history."
+    },
+    {
+      "name": "production-operations-engineer",
+      "directory": "production-operations-engineer",
+      "description": ""
+    },
+    {
+      "name": "python-backend",
+      "directory": "python-backend",
+      "description": ""
+    },
+    {
+      "name": "python-testing-patterns",
+      "directory": "python-testing-patterns",
+      "description": ""
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "directory": "reverse-engineer-anything",
+      "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Build AgentEnv bundles for web applications and Linux desktop apps from authorized live instances or captures. Use shipped-artifact and runtime evidence to explain features, compare versions, decompile code, or guide reconstruction. Skip REA for ordinary source-repository architecture analysis."
+    },
+    {
+      "name": "roo-conflict-resolution",
+      "directory": "roo-conflict-resolution",
+      "description": ""
+    },
+    {
+      "name": "security-engineering",
+      "directory": "security-engineering",
+      "description": ""
+    },
+    {
+      "name": "setup-pre-commit",
+      "directory": "setup-pre-commit",
+      "description": ""
+    },
+    {
+      "name": "systematic-debugging",
+      "directory": "systematic-debugging",
+      "description": "Investigate and resolve bugs, test failures, production incidents, performance regressions, and unexpected behavior using evidence-driven root-cause analysis, fast feedback loops, safe mitigation, controlled hypothesis testing, and regression verification."
+    },
+    {
+      "name": "tailwind-design-system",
+      "directory": "tailwind-design-system",
+      "description": "Build, refine, test, and maintain Tailwind CSS design systems, governed tokens, reusable components, accessible themes, and responsive interfaces. Use when creating or modifying design tokens, component architecture, Tailwind configuration, theming, or design-system standards in frontend projects."
+    },
+    {
+      "name": "test-driven-development",
+      "directory": "test-driven-development",
+      "description": ""
+    },
+    {
+      "name": "unified-senior-engineer",
+      "directory": "unified-senior-engineer",
+      "description": ""
+    },
+    {
+      "name": "verification-before-completion",
+      "directory": "verification-before-completion",
+      "description": ""
+    },
+    {
+      "name": "webapp-testing",
+      "directory": "webapp-testing",
+      "description": "Test, inspect, debug, and verify web applications using Playwright, Python Playwright, agent browser tools, and existing testing frameworks. Covers functional testing, end-to-end automation, responsive design, accessibility, visual regression, browser diagnostics, test isolation, and evidence-based QA reporting."
+    },
+    {
+      "name": "writing-plans",
+      "directory": "writing-plans",
+      "description": ""
+    }
+  ]
+}
