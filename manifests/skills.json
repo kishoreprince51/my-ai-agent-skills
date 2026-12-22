@@ -107,7 +107,7 @@
     {
       "name": "mandatory-skill-orchestrator",
       "directory": "mandatory-skill-orchestrator",
-      "description": "Mandatory skill orchestration system for coding agents. Discovers installed skills before every engineering task, identifies and activates all relevant specialists, reads their instructions, and coordinates overlapping workflows. Enforces a structured engineering process covering requirements, planning, architecture, implementation, debugging, testing, security, performance, databases, AI agents, advanced systems, DevOps, documentation, and final verification. Prevents relevant skills from being ignored while avoiding unnecessary activation and duplicated work. Ensures honest reporting of activated, unavailable, and blocked skills, with evidence-based results and quality checks.",
+      "description": "Discover, inspect, select, coordinate, and apply every relevant skill available in the current runtime for software and technical tasks. Respect skill invocation rules, coordinate agents and tools, compose specialist workflows, enforce authorization and resource limits, and verify outcomes with evidence.",
       "category": "ai-engineering"
     },
     {
