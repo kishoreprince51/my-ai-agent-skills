@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total": 44,
+  "total": 51,
   "skills": [
     {
       "name": "advanced-systems-engineering",
@@ -265,6 +265,48 @@
       "directory": "github-repo-polish",
       "description": "Audit, plan, or safely improve a GitHub repository's public presentation, documentation, visual assets, discoverability, community health, accessibility, and maintenance signals using evidence-based scoring and explicit approval boundaries.",
       "category": "documentation"
+    },
+    {
+      "name": "api-design",
+      "directory": "api-design",
+      "description": "Design, review, document, secure, evolve, and verify HTTP APIs using resource-oriented REST principles, OpenAPI contracts, compatibility rules, and production engineering practices.",
+      "category": "api"
+    },
+    {
+      "name": "database-design",
+      "directory": "database-design",
+      "description": "Design, evaluate, select, and evolve databases based on domain requirements, access patterns, consistency, deployment constraints, security, and measured performance.",
+      "category": "data-engineering"
+    },
+    {
+      "name": "desktop-app",
+      "directory": "desktop-app",
+      "description": "Guidance for desktop application engineering across framework selection, native integration, security boundaries, packaging, and release verification.",
+      "category": "desktop"
+    },
+    {
+      "name": "domain-modeling",
+      "directory": "domain-modeling",
+      "description": "Actively clarify and evolve a project's domain language, bounded contexts, glossary definitions, and consequential architecture decisions.",
+      "category": "ai-engineering"
+    },
+    {
+      "name": "feature-map",
+      "directory": "feature-map",
+      "description": "Use the Onyx feature map to understand product behavior, locate responsible code, trace change impact, and review feature changes.",
+      "category": "architecture"
+    },
+    {
+      "name": "ralph-loop",
+      "directory": "ralph-loop",
+      "description": "Plan, prepare, run, resume, and verify bounded Ralph-style autonomous coding loops. Convert requirements into small, testable work items; execute one focused task per iteration.",
+      "category": "ai-engineering"
+    },
+    {
+      "name": "react-best-practices",
+      "directory": "react-best-practices",
+      "description": "Build, review, refactor, and optimize React and Next.js applications using version-aware React fundamentals, Vercel performance guidance, and accessible UI.",
+      "category": "frontend"
     }
   ]
 }

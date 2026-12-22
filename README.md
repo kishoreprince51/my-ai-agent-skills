@@ -2,7 +2,7 @@
 
 ![AI Agent Skills Library](assets/banners/hero.svg)
 
-**A curated collection of 44 production-oriented AI agent skills.**
+**A curated collection of 51 production-oriented AI agent skills.**
 
 This repository gathers specialized skills for software engineering, architecture, security, testing, debugging, documentation, DevOps, and AI agent development into one consistent, discoverable library.
 
@@ -53,7 +53,7 @@ The goal is simple: give an agent the right skill for the right task, with no gu
 
 | Metric | Value |
 |---|---|
-| Total skills | 44 |
+| Total skills | 51 |
 | Categories | 14 |
 | Skill format | `skills/<name>/SKILL.md` |
 | License | MIT |
@@ -86,10 +86,11 @@ Category counts are based on the primary category assigned to each skill in `man
 
 ## Skill Catalog
 
-All 44 skills, listed alphabetically. Each name links to its `SKILL.md`.
+All 51 skills, listed alphabetically. Each name links to its `SKILL.md`.
 
 | Skill | Category | Description |
 |---|---|---|
+| [api-design](skills/api-design/SKILL.md) | API | Design, review, document, secure, evolve, and verify HTTP APIs using resource-oriented REST principles, OpenAPI contracts, compatibility rules, and production engineering practices. |
 | [advanced-systems-engineering](skills/advanced-systems-engineering/SKILL.md) | AI Engineering | Cloud architecture, RAG, chaos engineering, data engineering, AI red teaming |
 | [agent-browser](skills/agent-browser/SKILL.md) | Browser Automation | Browser automation CLI for AI agents |
 | [ai-agent-development](skills/ai-agent-development/SKILL.md) | AI Engineering | Design, build, debug, evaluate AI agents and multi-agent systems |
@@ -98,10 +99,13 @@ All 44 skills, listed alphabetically. Each name links to its `SKILL.md`.
 | [browser-use](skills/browser-use/SKILL.md) | Browser Automation | Browser automation with Playwright |
 | [context7-mcp](skills/context7-mcp/SKILL.md) | MCP Integration | Context7 MCP server integration |
 | [context7-mcp-claude](skills/context7-mcp-claude/SKILL.md) | MCP Integration | Context7 MCP server (Claude variant) |
+| [database-design](skills/database-design/SKILL.md) | Data Engineering | Design, evaluate, select, and evolve databases based on domain requirements, access patterns, consistency, deployment constraints, security, and measured performance. |
 | [documentation-writer](skills/documentation-writer/SKILL.md) | Documentation | Documentation engineering with Diataxis |
+| [domain-modeling](skills/domain-modeling/SKILL.md) | AI Engineering | Actively clarify and evolve a project's domain language, bounded contexts, glossary definitions, and consequential architecture decisions. |
 | [executing-plans](skills/executing-plans/SKILL.md) | Documentation | Implementation plan execution |
 | [extract-design-system](skills/extract-design-system/SKILL.md) | Frontend | Design system extraction from websites |
 | [find-skills](skills/find-skills/SKILL.md) | AI Engineering | Skill discovery and installation |
+| [feature-map](skills/feature-map/SKILL.md) | Architecture | Use the Onyx feature map to understand product behavior, locate responsible code, trace change impact, and review feature changes. |
 | [frontend-design](skills/frontend-design/SKILL.md) | Frontend | Distinctive UI design guidance |
 | [fullstack-production-engineer](skills/fullstack-production-engineer/SKILL.md) | Architecture | Full-stack engineering and integration |
 | [github-repo-polish](skills/github-repo-polish/SKILL.md) | Documentation | Repository presentation audit and polish |
@@ -121,8 +125,11 @@ All 44 skills, listed alphabetically. Each name links to its `SKILL.md`.
 | [ponytail-task-to-pr](skills/ponytail-task-to-pr/SKILL.md) | DevOps | Task to pull request workflow |
 | [prd-creator](skills/prd-creator/SKILL.md) | Documentation | Product requirement documents |
 | [production-operations-engineer](skills/production-operations-engineer/SKILL.md) | DevOps | DevOps and production operations |
+| [desktop-app](skills/desktop-app/SKILL.md) | Desktop | Guidance for desktop application engineering across framework selection, native integration, security boundaries, packaging, and release verification. |
 | [python-backend](skills/python-backend/SKILL.md) | Backend | Python backend development |
 | [python-testing-patterns](skills/python-testing-patterns/SKILL.md) | Testing | Python testing strategies |
+| [ralph-loop](skills/ralph-loop/SKILL.md) | AI Engineering | Plan, prepare, run, resume, and verify bounded Ralph-style autonomous coding loops. Convert requirements into small, testable work items; execute one focused task per iteration. |
+| [react-best-practices](skills/react-best-practices/SKILL.md) | Frontend | Build, review, refactor, and optimize React and Next.js applications using version-aware React fundamentals, Vercel performance guidance, and accessible UI. |
 | [reverse-engineer-anything](skills/reverse-engineer-anything/SKILL.md) | Quality | Reverse engineering toolkit |
 | [roo-conflict-resolution](skills/roo-conflict-resolution/SKILL.md) | DevOps | Git conflict resolution |
 | [security-engineering](skills/security-engineering/SKILL.md) | Security | Security engineering and auditing |
